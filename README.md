@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on Chess Engines, AI Projects.
 - 📫 How to reach me abolfazlmalekpour47@gmail.com
 - 😄 Pronouns: he/him
-- ⚡ Fun fact: I don't have any.
+- ⚡ Fun fact: I'm a comic nerd and a big Sentry fan. :)
 - Why does my profile picture look like a beard?
 
 <!---
